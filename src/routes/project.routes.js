@@ -42,7 +42,6 @@ router
     .route("/:projectId/members")
     .get(getProjectMembers)
     .post(
-        validateProjectPermission([UserRolesEnum.ADMIN]),
         addMemberToProjectValidator(),
         validate,
         addMembersToProject
