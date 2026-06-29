@@ -174,7 +174,7 @@ const deleteTask = asyncHandler(async (req, res) => {
     }
 
     // also delete subtasks
-    await Subtask.deleteMany({ task: taskId });
+    await Subtask.deleteMany({});
 
     return res.status(200).json(
         new ApiResponse(200, task, "Task deleted successfully")
