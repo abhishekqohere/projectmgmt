@@ -103,9 +103,10 @@ const login = asyncHandler(async (req, res) => {
     )
 
     const options = {
-        httpOnly: true,
-        secure: true
-    }
+    httpOnly: false,
+    secure: false,
+    sameSite: "none"
+}
 
     return res
         .status(200)
